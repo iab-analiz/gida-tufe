@@ -1,0 +1,18 @@
+{
+  "guncelleme_tarihi": "2026-12-25",
+  "genel_gida_endeks": 151.3975,
+  "gunluk_degisim_pct": 0.05,
+  "aylik_1_24_pct": 2.8,
+  "yillik_degisim_pct": 33.07,
+  "alt_gruplar": {
+    "cekirdek_gida": 145.2734,
+    "taze_meyve_sebze": 167.4492,
+    "alkolsuz_icecekler": 152.6859
+  },
+  "kapsam": {
+    "toplam_sku": 1854,
+    "canli_guncel": 1582,
+    "carry_forward": 266,
+    "mevsimlik_cf": 6
+  }
+}
