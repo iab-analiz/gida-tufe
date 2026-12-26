@@ -11,8 +11,8 @@
   },
   "kapsam": {
     "toplam_sku": 1854,
-    "canli_guncel": 1560,
-    "carry_forward": 288,
+    "canli_guncel": 1600,
+    "carry_forward": 248,
     "mevsimlik_cf": 6
   }
 }
